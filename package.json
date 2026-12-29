@@ -1,0 +1,16 @@
+{
+  "name": "mechlab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "MechLab — Offline Hebrew interactive study lab for mechanical-engineering students",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.js",
+    "validate": "node scripts/validate-metrics.mjs",
+    "check": "node scripts/build.mjs && node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

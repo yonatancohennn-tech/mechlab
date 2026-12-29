@@ -1,0 +1,156 @@
+/* Print stylesheet for Exam Mode formula sheets and worked solutions (A4 Offline Print Ready) */
+
+@page {
+  size: A4 portrait;
+  margin: 10mm;
+}
+
+@media print {
+  :root,
+  :root[data-theme="dark"] {
+    --bg-page: #ffffff;
+    --surface: #ffffff;
+    --surface-elevated: #f8f9fa;
+    --surface-subtle: #f1f3f5;
+    --border: #bfc6ce;
+    --border-strong: #6b7280;
+    --text-primary: #000000;
+    --text-secondary: #1f2937;
+    --text-muted: #374151;
+    --accent: #0f3d8a;
+    --accent-soft: #eef3fb;
+    --accent-ink: #ffffff;
+    --success: #0f6259;
+    --success-soft: #e6f4f1;
+    --warning: #92400e;
+    --warning-soft: #fef3c7;
+    --danger: #991b1b;
+    --danger-soft: #fee2e2;
+    --plot-bg: #ffffff;
+    --plot-grid: #d1d5db;
+    --plot-grid-minor: #e5e7eb;
+    --plot-axis: #111827;
+    --plot-zero: #4b5563;
+    --series-1: #0f3d8a;
+    --series-2: #b9380b;
+    --series-3: #0f6259;
+    --series-4: #5b21b6;
+    --series-5: #92400e;
+    --series-6: #991b1b;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 9.5pt;
+    line-height: 1.35;
+  }
+
+  .ml-topbar,
+  .ml-sidebar,
+  .ml-backdrop,
+  .ml-tabs,
+  .ml-no-print,
+  .skip-link {
+    display: none !important;
+  }
+
+  .ml-shell {
+    display: block;
+  }
+
+  .ml-main {
+    max-width: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  .ml-card,
+  .ml-step,
+  .ml-formula-section {
+    box-shadow: none !important;
+  }
+
+  .ml-step,
+  .ml-formula-item,
+  .ml-formula-diagram,
+  .ml-formula-table-wrap {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .ml-formula-sec-head {
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+
+  .ml-formula-sheet-header {
+    padding: 0.45rem 0.65rem;
+    border-width: 1.5px;
+    border-color: #111827;
+  }
+
+  .ml-formula-sheet-header h2 {
+    font-size: 13pt;
+  }
+
+  /* Respect user's single-column vs compact 2-column choice on print */
+  .ml-formula-grid {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 6pt !important;
+  }
+
+  .ml-formula-sheet.is-compact .ml-formula-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 6pt !important;
+  }
+
+  .ml-formula-section {
+    padding: 6pt !important;
+    gap: 3.5pt !important;
+    border-color: #9ca3af;
+    break-inside: auto !important;
+    page-break-inside: auto !important;
+  }
+
+  .ml-formula-sec-title {
+    font-size: 10pt !important;
+  }
+
+  .ml-formula-sec-en,
+  .ml-formula-sign,
+  .ml-formula-item-note {
+    font-size: 7.5pt !important;
+  }
+
+  .ml-formula-section .math-block {
+    padding: 3.5pt 5pt !important;
+    margin-block: 1.5pt !important;
+    font-size: 7.8pt !important;
+    border-color: #9ca3af !important;
+    background: #f8f9fa !important;
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+
+  .ml-formula-diagram {
+    max-width: 100%;
+  }
+
+  .ml-formula-table-wrap,
+  .ml-table-wrap {
+    overflow: visible !important;
+  }
+
+  .ml-formula-table {
+    table-layout: auto;
+    word-break: break-word;
+  }
+
+  .ml-formula-table th,
+  .ml-formula-table td {
+    padding: 2pt 3pt !important;
+    font-size: 7.2pt !important;
+  }
+}

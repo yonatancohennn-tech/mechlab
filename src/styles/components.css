@@ -1,0 +1,453 @@
+/* Reusable Engineering Lab UI Components */
+
+.ml-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-sm);
+  min-width: 0;
+}
+
+.ml-card-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.ml-module-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.ml-module-card:hover {
+  border-color: var(--accent);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+  text-decoration: none;
+}
+
+/* Buttons */
+.ml-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: 0.45rem 0.9rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.14s ease, border-color 0.14s ease;
+}
+
+.ml-btn:hover:not(:disabled) {
+  background: var(--surface-subtle);
+}
+
+.ml-btn:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+
+.ml-btn-xs {
+  padding: 0.25rem 0.55rem;
+  font-size: var(--text-xs);
+}
+
+.ml-btn-primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.ml-btn-primary:hover:not(:disabled) {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+}
+
+.ml-btn-ghost {
+  border-color: transparent;
+  background: transparent;
+}
+
+/* Badges & Pills */
+.ml-badge {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  max-width: 100%;
+  padding: 0.15rem 0.55rem;
+  border-radius: var(--radius-pill);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  background: var(--surface-subtle);
+  color: var(--text-secondary);
+  overflow-wrap: anywhere;
+}
+
+.ml-badge-accent {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.ml-badge-success {
+  background: var(--success-soft);
+  color: var(--success);
+}
+
+.ml-badge-warning {
+  background: var(--warning-soft);
+  color: var(--warning);
+}
+
+.ml-badge-danger {
+  background: var(--danger-soft);
+  color: var(--danger);
+}
+
+/* Module Tablist */
+.ml-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+  border-bottom: 1px solid var(--border);
+  margin-bottom: var(--space-5);
+}
+
+.ml-tab {
+  position: relative;
+  padding: var(--space-3) var(--space-4);
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+}
+
+.ml-tab:hover {
+  color: var(--text-primary);
+  background: var(--surface-subtle);
+}
+
+.ml-tab[aria-selected="true"] {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.ml-tab[aria-selected="true"]::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: -1px;
+  height: 2px;
+  background: var(--accent);
+}
+
+/* Form fields & engineering parameter controls */
+.ml-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin-bottom: var(--space-3);
+}
+
+.ml-field-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.ml-field-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-width: 0;
+}
+
+.ml-range {
+  flex: 1 1 8rem;
+  min-width: 0;
+  direction: ltr;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.ml-input {
+  width: 100%;
+  min-width: 0;
+  padding: 0.4rem 0.6rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--surface-elevated);
+  color: var(--text-primary);
+  font-size: var(--text-sm);
+}
+
+.ml-input-num {
+  width: 6.2rem;
+  flex-shrink: 0;
+  direction: ltr;
+  text-align: left;
+  font-family: var(--font-mono);
+}
+
+/* Practice choice radio group */
+.ml-choice-fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+
+.ml-choice-option {
+  display: flex;
+  gap: 0.55rem;
+  align-items: flex-start;
+  padding: 0.45rem 0.6rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-elevated);
+  cursor: pointer;
+}
+
+.ml-choice-option:hover {
+  border-color: var(--accent);
+}
+
+.ml-choice-option input[type="radio"] {
+  margin-top: 0.25rem;
+  flex-shrink: 0;
+}
+
+/* KPI Metrics Strip */
+.ml-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 140px), 1fr));
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+}
+
+.ml-kpi {
+  padding: var(--space-3);
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-elevated);
+  min-width: 0;
+}
+
+.ml-kpi-label {
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  margin-bottom: 2px;
+  overflow-wrap: break-word;
+}
+
+.ml-kpi-value {
+  font-family: var(--font-mono);
+  font-size: clamp(0.95rem, 3.2vw, var(--text-lg));
+  font-weight: 700;
+  color: var(--text-primary);
+  direction: ltr;
+  unicode-bidi: isolate;
+  overflow-wrap: anywhere;
+}
+
+.ml-kpi-value.is-hebrew {
+  direction: rtl;
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+}
+
+.ml-kpi-value.is-mixed {
+  direction: rtl;
+}
+
+.ml-kpi-unit-he {
+  font-family: var(--font-sans);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.ml-kpi-status {
+  margin-top: 0.3rem;
+}
+
+/* Plot containers */
+.ml-plot-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+  overflow: hidden;
+  min-width: 0;
+}
+
+.ml-plot-canvas {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  border-radius: var(--radius-sm);
+}
+
+.ml-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Step-by-step Hebrew derivation list */
+.ml-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.ml-step {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.ml-step-num {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+
+.ml-step h3,
+.ml-step h4 {
+  font-size: var(--text-base);
+  margin-bottom: var(--space-2);
+}
+
+/* Practice feedback alerts */
+.ml-feedback {
+  margin-top: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-sm);
+  font-size: var(--text-sm);
+  font-weight: 600;
+}
+
+.ml-feedback.is-correct {
+  background: var(--success-soft);
+  color: var(--success);
+  border: 1px solid var(--success);
+}
+
+.ml-feedback.is-wrong {
+  background: var(--danger-soft);
+  color: var(--danger);
+  border: 1px solid var(--danger);
+}
+
+/* Progress bar */
+.ml-progress {
+  height: 8px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-subtle);
+  overflow: hidden;
+}
+
+.ml-progress-bar {
+  height: 100%;
+  background: var(--accent);
+  border-radius: var(--radius-pill);
+  transition: width 0.25s ease;
+}
+
+/* Formula table */
+.ml-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--text-sm);
+}
+
+.ml-table th,
+.ml-table td {
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--border);
+  text-align: start;
+}
+
+.ml-table th {
+  font-weight: 700;
+  color: var(--text-primary);
+  background: var(--surface-elevated);
+}
+
+@media (max-width: 600px) {
+  .ml-card {
+    padding: var(--space-3);
+  }
+
+  .ml-tab {
+    padding: var(--space-2) var(--space-3);
+    font-size: var(--text-xs);
+  }
+
+  .ml-step {
+    grid-template-columns: 1.75rem minmax(0, 1fr);
+    gap: var(--space-2);
+    padding: var(--space-3);
+  }
+
+  .ml-step-num {
+    width: 1.75rem;
+    height: 1.75rem;
+    font-size: var(--text-xs);
+  }
+
+  .ml-input-num {
+    width: 5.2rem;
+  }
+
+  .ml-btn-xs {
+    min-height: 36px;
+    padding: 0.35rem 0.65rem;
+  }
+}
+
+@media (pointer: coarse) {
+  .ml-btn-xs,
+  .ml-tab,
+  .ml-nav-link {
+    min-height: 40px;
+  }
+}

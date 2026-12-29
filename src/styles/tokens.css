@@ -1,0 +1,121 @@
+/* MechLab Design Tokens — Precision Engineering Lab (Light + Dark) */
+
+:root {
+  /* Typography (local offline stacks only) */
+  --font-sans: "Segoe UI", "Heebo", "Arial Hebrew", system-ui, -apple-system, Arial, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", "Consolas", "Liberation Mono", "Courier New", monospace;
+
+  /* Type scale */
+  --text-xs: 0.78rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.15rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+
+  /* Radii & borders */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-pill: 999px;
+
+  /* Layout metrics */
+  --sidebar-width: 272px;
+  --topbar-height: 58px;
+
+  /* Light theme surfaces & ink */
+  --bg-page: #f4f6f9;
+  --surface: #ffffff;
+  --surface-elevated: #f8fafc;
+  --surface-subtle: #eef2f7;
+  --border: #d8e0ea;
+  --border-strong: #7c8da1;
+
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #526071;
+
+  /* Brand & semantic */
+  --accent: #0f52ba;
+  --accent-hover: #0a3d8f;
+  --accent-soft: #e6effd;
+  --accent-ink: #ffffff;
+
+  --success: #0f766e;
+  --success-soft: #e6f7f5;
+  --warning: #b45309;
+  --warning-soft: #fef3c7;
+  --danger: #b91c1c;
+  --danger-soft: #fee2e2;
+
+  /* Plot tokens (read by src/plot/theme.js) */
+  --plot-bg: #ffffff;
+  --plot-grid: #e2e8f0;
+  --plot-grid-minor: #f1f5f9;
+  --plot-axis: #475569;
+  --plot-zero: #7c8da1;
+
+  /* Colorblind-safe high-contrast engineering plot palette (WCAG AA compliant) */
+  --series-1: #0f52ba;
+  --series-2: #b83b0a;
+  --series-3: #0d9488;
+  --series-4: #7c3aed;
+  --series-5: #9a6700;
+  --series-6: #dc2626;
+
+  /* Elevation */
+  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 6px 18px rgba(15, 23, 42, 0.08);
+  --focus-ring: 0 0 0 3px rgba(15, 82, 186, 0.35);
+}
+
+:root[data-theme="dark"] {
+  --bg-page: #0b1220;
+  --surface: #121c2e;
+  --surface-elevated: #172338;
+  --surface-subtle: #1d2b44;
+  --border: #26354f;
+  --border-strong: #587199;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #b7c4d6;
+  --text-muted: #8a9bb5;
+
+  --accent: #5b9dff;
+  --accent-hover: #7fb4ff;
+  --accent-soft: rgba(91, 157, 255, 0.16);
+  --accent-ink: #071224;
+
+  --success: #2dd4bf;
+  --success-soft: rgba(45, 212, 191, 0.14);
+  --warning: #fbbf24;
+  --warning-soft: rgba(251, 191, 36, 0.14);
+  --danger: #f87171;
+  --danger-soft: rgba(248, 113, 113, 0.15);
+
+  --plot-bg: #0f172a;
+  --plot-grid: #233249;
+  --plot-grid-minor: #182336;
+  --plot-axis: #94a3b8;
+  --plot-zero: #64748b;
+
+  --series-1: #60a5fa;
+  --series-2: #fb923c;
+  --series-3: #2dd4bf;
+  --series-4: #c084fc;
+  --series-5: #facc15;
+  --series-6: #f87171;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 10px 24px rgba(0, 0, 0, 0.4);
+  --focus-ring: 0 0 0 3px rgba(91, 157, 255, 0.4);
+}

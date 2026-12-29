@@ -1,0 +1,107 @@
+/* Module 2 (Stress, Torsion & Buckling) Interactive Lab Styles — RTL/LTR, Light + Dark, Responsive */
+
+.ml-stress-subnav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  padding: var(--space-2);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.ml-stress-subnav-btn {
+  flex: 1 1 130px;
+  padding: 0.45rem 0.85rem;
+  font-size: var(--text-sm);
+  border-radius: var(--radius-sm);
+}
+
+.ml-stress-subnav-btn.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.ml-stress-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.ml-stress-preset-btn {
+  padding: 0.32rem 0.7rem;
+  font-size: var(--text-xs);
+  border-radius: var(--radius-pill);
+}
+
+.ml-stress-preset-btn.is-active,
+.ml-stress-mat-btn.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.ml-stress-subpanel {
+  padding: 0.65rem;
+  border-radius: var(--radius-sm);
+  border: 1px dashed var(--border-strong);
+  background: var(--surface-elevated);
+}
+
+.ml-stress-sec-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem;
+}
+
+.ml-stress-mini-lbl {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.ml-feedback-warn {
+  background: var(--warning-soft);
+  color: var(--warning);
+  border: 1px solid var(--warning);
+}
+
+.ml-stress-row-crit {
+  background: var(--danger-soft);
+}
+
+.ml-stress-buckling-vis {
+  display: grid;
+  grid-template-columns: minmax(220px, 280px) minmax(0, 1fr);
+  gap: var(--space-3);
+  align-items: stretch;
+}
+
+@media (max-width: 780px) {
+  .ml-stress-buckling-vis {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .ml-stress-preset-btn,
+  .ml-stress-subnav-btn {
+    min-height: 36px;
+  }
+}
+
+@media (pointer: coarse) {
+  .ml-stress-preset-btn,
+  .ml-stress-subnav-btn {
+    min-height: 40px;
+  }
+}
+
+@media (max-width: 400px) {
+  .ml-stress-sec-grid {
+    grid-template-columns: 1fr;
+  }
+}

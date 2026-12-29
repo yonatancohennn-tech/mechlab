@@ -1,0 +1,140 @@
+/* Module 1 (Beams) Interactive Lab Styles — RTL/LTR, Light + Dark, Responsive */
+
+.ml-btn-danger-ghost {
+  border-color: transparent;
+  background: transparent;
+  color: var(--danger);
+  font-weight: 700;
+  min-width: 2.25rem;
+  min-height: 2.25rem;
+  padding: 0.25rem 0.5rem;
+  line-height: 1.1;
+}
+
+.ml-btn-danger-ghost:hover {
+  background: var(--danger-soft);
+}
+
+.ml-beam-presets {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.ml-beam-preset-btn {
+  padding: 0.32rem 0.7rem;
+  font-size: var(--text-xs);
+  border-radius: var(--radius-pill);
+}
+
+.ml-beam-preset-btn.is-active,
+.ml-beam-mat-btn.is-active,
+.ml-beam-layout-toggle[aria-pressed="true"] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.ml-beam-item-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.ml-beam-item-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.5rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-elevated);
+}
+
+.ml-beam-item-row select {
+  flex: 1 1 7.5rem;
+  min-width: 0;
+  padding: 0.3rem 0.4rem;
+  font-size: var(--text-xs);
+}
+
+.ml-beam-load-card {
+  padding: 0.55rem 0.65rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface-elevated);
+}
+
+.ml-beam-load-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.45rem;
+}
+
+.ml-beam-load-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.ml-beam-mini-lbl {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+}
+
+.ml-beam-subpanel {
+  padding: 0.65rem;
+  border-radius: var(--radius-sm);
+  border: 1px dashed var(--border-strong);
+  background: var(--surface-elevated);
+}
+
+.ml-beam-sec-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem;
+}
+
+.ml-beam-probe-readout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.25rem;
+}
+
+.ml-beam-diagrams-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+@media (max-width: 960px) {
+  .ml-beam-layout-toggle {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .ml-beam-preset-btn,
+  .ml-beam-item-row select {
+    min-height: 36px;
+  }
+}
+
+@media (pointer: coarse) {
+  .ml-beam-preset-btn,
+  .ml-beam-item-row select {
+    min-height: 40px;
+  }
+}
+
+@media (max-width: 400px) {
+  .ml-beam-sec-grid {
+    grid-template-columns: 1fr;
+  }
+}
